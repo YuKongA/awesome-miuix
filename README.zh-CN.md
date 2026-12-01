@@ -45,6 +45,7 @@
 ### 影音媒体
 
 - [Melox](https://github.com/Inefy-03/Melox) ![GitHub Stars](https://img.shields.io/github/stars/Inefy-03/Melox?style=flat) - 一款基于 Jetpack Compose、Miuix 和 AndroidX Media3 构建的 Android 本地音乐播放器。
+- [寻音](https://github.com/misaka10902/Megurine) ![GitHub Stars](https://img.shields.io/github/stars/misaka10902/Megurine?style=flat) - 一款基于 Jetpack Compose、Compose Miuix、AndroidX Media3 和 OkHttp3 构建的 Android 多源在线音乐播放器，支持 GD Studio API 在线音源、LISTEN.moe 在线电台歌曲、WebDAV 云端歌曲和本地歌曲的播放。
 
 ### 效率工具
 
