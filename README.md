@@ -44,6 +44,7 @@ Open-source applications with interfaces built using Miuix, provided as implemen
 ### Media
 
 - [Melox](https://github.com/Inefy-03/Melox) ![GitHub Stars](https://img.shields.io/github/stars/Inefy-03/Melox?style=flat) - Android local music player built with Jetpack Compose, Miuix, and AndroidX Media3.
+- [Megurine](https://github.com/misaka10902/Megurine) ![GitHub Stars](https://img.shields.io/github/stars/misaka10902/Megurine?style=flat) - Android music player built with Jetpack Compose, Miuix, AndroidX Media3 and OkHttp3, supporting songs from MusicFree, LISTEN.moe, MediaStore and WebDAV servers.
 
 ### Productivity
 
