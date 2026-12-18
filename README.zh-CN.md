@@ -60,6 +60,7 @@
 ### 社交 / 通讯
 
 - [c001apk](https://github.com/KiritoXDone/c001apk) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/c001apk?style=flat) - 基于 Jetpack Compose 与 Miuix 构建的第三方酷安 Android 客户端。
+- [喵扑（Miaopu）](https://github.com/KiritoXDone/Miaopu) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/Miaopu?style=flat) - 基于 Jetpack Compose 与 Miuix 构建的第三方虎扑 Android 客户端，支持电竞与体育赛程订阅、赛事评分、社区评论及桌面小部件。
 
 ### 系统工具
 
