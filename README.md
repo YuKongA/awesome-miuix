@@ -17,6 +17,7 @@ Discover Miuix, try its components, and explore how other projects use it. This 
     - [Media](#media)
     - [Productivity](#productivity)
     - [Root](#root)
+    - [Social / Communication](#social--communication)
     - [System Tools](#system-tools)
     - [VPN / Proxy](#vpn--proxy)
     - [Xposed](#xposed)
@@ -54,6 +55,10 @@ Open-source applications with interfaces built using Miuix, provided as implemen
 
 - [KernelSU](https://github.com/tiann/KernelSU) ![GitHub Stars](https://img.shields.io/github/stars/tiann/KernelSU?style=flat) - Kernel-based Android root solution with a manager supporting Material / Miuix themes.
 - [LSPrivilege](https://github.com/LSPosed/LSPrivilege) ![GitHub Stars](https://img.shields.io/github/stars/LSPosed/LSPrivilege?style=flat) - Modular Android kernel privilege-escalation app for gaining temporary root.
+
+### Social / Communication
+
+- [c001apk](https://github.com/KiritoXDone/c001apk) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/c001apk?style=flat) - Unofficial third-party Coolapk Android client built with Jetpack Compose and Miuix.
 
 ### System Tools
 
