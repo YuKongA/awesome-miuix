@@ -17,6 +17,7 @@
     - [影音媒体](#影音媒体)
     - [效率工具](#效率工具)
     - [Root](#root)
+    - [社交 / 通讯](#社交--通讯)
     - [系统工具](#系统工具)
     - [VPN / 代理](#vpn--代理)
     - [Xposed](#xposed)
@@ -55,6 +56,10 @@
 
 - [KernelSU](https://github.com/tiann/KernelSU) ![GitHub Stars](https://img.shields.io/github/stars/tiann/KernelSU?style=flat) - 基于内核的 Android Root 方案，管理器支持 Material / Miuix 双主题。
 - [LSPrivilege](https://github.com/LSPosed/LSPrivilege) ![GitHub Stars](https://img.shields.io/github/stars/LSPosed/LSPrivilege?style=flat) - 用于获取临时 root 权限的模块化 Android 内核提权应用。
+
+### 社交 / 通讯
+
+- [喵扑（Miaopu）](https://github.com/KiritoXDone/Miaopu) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/Miaopu?style=flat) - 基于 Jetpack Compose 与 Miuix 构建的第三方虎扑 Android 客户端，支持电竞与体育赛程订阅、赛事评分、社区评论及桌面小部件。
 
 ### 系统工具
 

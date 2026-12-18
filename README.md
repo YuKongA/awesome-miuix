@@ -17,6 +17,7 @@ Discover Miuix, try its components, and explore how other projects use it. This 
     - [Media](#media)
     - [Productivity](#productivity)
     - [Root](#root)
+    - [Social / Communication](#social--communication)
     - [System Tools](#system-tools)
     - [VPN / Proxy](#vpn--proxy)
     - [Xposed](#xposed)
@@ -54,6 +55,10 @@ Open-source applications with interfaces built using Miuix, provided as implemen
 
 - [KernelSU](https://github.com/tiann/KernelSU) ![GitHub Stars](https://img.shields.io/github/stars/tiann/KernelSU?style=flat) - Kernel-based Android root solution with a manager supporting Material / Miuix themes.
 - [LSPrivilege](https://github.com/LSPosed/LSPrivilege) ![GitHub Stars](https://img.shields.io/github/stars/LSPosed/LSPrivilege?style=flat) - Modular Android kernel privilege-escalation app for gaining temporary root.
+
+### Social / Communication
+
+- [Miaopu (喵扑)](https://github.com/KiritoXDone/Miaopu) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/Miaopu?style=flat) - Unofficial third-party Hupu Android client for esports and sports match schedules, player ratings, community comments, and home screen widgets.
 
 ### System Tools
 
