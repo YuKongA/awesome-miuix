@@ -60,6 +60,7 @@ Open-source applications with interfaces built using Miuix, provided as implemen
 
 - [c001apk](https://github.com/KiritoXDone/c001apk) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/c001apk?style=flat) - Unofficial third-party Coolapk Android client built with Jetpack Compose and Miuix.
 - [Miaopu (喵扑)](https://github.com/KiritoXDone/Miaopu) ![GitHub Stars](https://img.shields.io/github/stars/KiritoXDone/Miaopu?style=flat) - Unofficial third-party Hupu Android client for esports and sports match schedules, player ratings, community comments, and home screen widgets.
+- [c001apk-Revived](https://github.com/frisk1127/c001apk-Revived) ![GitHub Stars](https://img.shields.io/github/stars/frisk1127/c001apk-Revived?style=flat) - Third-party Coolapk Android client built with Jetpack Compose, supporting Miuix (OS4/OS3) and Material 3 Expressive themes, Live Photo / HDR viewing, and collection management.
 
 ### System Tools
 
