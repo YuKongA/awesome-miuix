@@ -46,6 +46,7 @@
 ### 效率工具
 
 - [Nexio课程表（NexioSchedule）](https://github.com/HaoZai000/NexioSchedule) ![GitHub Stars](https://img.shields.io/github/stars/HaoZai000/NexioSchedule?style=flat) - Android 课程表应用，支持课表管理、教务系统导入、WebDAV 同步、课程提醒与桌面小组件。
+- [澎湃记 (HyperPickupCode)](https://github.com/badnng/Hyper-pick-up-code) ![GitHub Stars](https://img.shields.io/github/stars/badnng/Hyper-pick-up-code?style=flat) - 基于Live Update方案的取餐码上岛方案，UI使用 Miuix 与 Material 3 Expressive 双界面，提供 离线/在线 识别 取餐/取件码等信息并通过 Live Update/小米超级岛上岛的提醒
 
 ### Root
 

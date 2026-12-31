@@ -46,6 +46,7 @@ Open-source applications with UI built using Miuix, listed as implementation ref
 ### Productivity
 
 - [Nexio课程表 (NexioSchedule)](https://github.com/HaoZai000/NexioSchedule) ![GitHub Stars](https://img.shields.io/github/stars/HaoZai000/NexioSchedule?style=flat) - Android course schedule application with timetable management, academic system import, WebDAV sync, course reminders, and home screen widgets.
+- [澎湃记 (HyperPickupCode)](https://github.com/badnng/Hyper-pick-up-code) ![GitHub Stars](https://img.shields.io/github/stars/badnng/Hyper-pick-up-code?style=flat) - Offline and online recognition of food and parcel pickup codes, with reminders via Android Live Updates and Xiaomi HyperIsland. Supports both Miuix and Material 3 Expressive UIs.
 
 ### Root
 
